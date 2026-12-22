@@ -1,1 +1,27 @@
-<img width="1042" alt="Screenshot 2025-02-12 at 12 58 25" src="https://github.com/user-attachments/assets/6a2b052d-c66a-4032-86fd-5c31f355bb90" />
+# Hi, I’m Diego 👋
+
+I build **data and AI products**.
+
+I’ve worked across e-commerce, FMCG and Big Tech, building products for sales, finance, operations, procurement and supply chain teams.
+
+**What I build and share here**
+
+- AI agents and multi-agent systems for real business workflows.
+- Decision-support products for forecasting, optimization and recommendations.
+- Data platforms, pipelines and integrations that power AI applications.
+- Agentic coding frameworks, evaluation systems and automated quality controls.
+- Practical playbooks for taking AI products from prototype to production.
+
+I bring my product and delivery mindset to agentic coding, with a particular focus on **quality, reliability and building for scale**.
+
+## More about me
+
+- **AI Product Manager** at Google, previously at PepsiCo. My work spans product strategy, delivery and operations.
+
+- **Business-minded builder.** I care as much about the commercial side of a product as the technology behind it, and how both come together in complex enterprise environments at scale.
+
+- I write about **product, technology and delivery in the era of AI**, drawing on my experience and the brilliant people I’ve worked with along the way.
+
+## Let's connect
+
+[Threads](https://www.threads.com/@doppiohg) · [LinkedIn](https://www.linkedin.com/in/iamdiegohg/)
