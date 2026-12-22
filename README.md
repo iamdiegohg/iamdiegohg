@@ -1,6 +1,6 @@
 # Hi, I’m Diego 👋
 
-I build **data and AI products**.
+I explore how **data and AI products** are built, delivered and scaled in enterprise environments. I turn what I learn into practical playbooks, reusable agent skills and working implementations.
 
 I’ve worked across e-commerce, FMCG and Big Tech, building products for sales, finance, operations, procurement and supply chain teams.
 
