@@ -21,7 +21,3 @@ I bring my product and delivery mindset to agentic coding, with a particular foc
 - **Business-minded builder.** I care as much about the commercial side of a product as the technology behind it, and how both come together in complex enterprise environments at scale.
 
 - I write about **product, technology and delivery in the era of AI**, drawing on my experience and the brilliant people I’ve worked with along the way.
-
-## Let's connect
-
-[Threads](https://www.threads.com/@doppiohg) · [LinkedIn](https://www.linkedin.com/in/iamdiegohg/)
